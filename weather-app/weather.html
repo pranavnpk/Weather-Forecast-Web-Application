@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Weather App</title>
+  <link rel="stylesheet" href="css/weather.css">
+</head>
+<body>
+
+  <div class="weather-container">
+
+    <button class="back-btn" onclick="backToChoose()">← Back</button>
+
+    <h1>☁️ Weather App</h1>
+    <p id="weatherType" class="subtitle"></p>
+
+    <div class="search-box">
+      <input type="text" id="city" placeholder="Enter city name">
+      <button onclick="getWeather()">Search</button>
+    </div>
+
+    <div id="result" class="result-box"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
